@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 309" width="1000" height="309">
+  <defs>
+<linearGradient id="oss-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0c1424"/><stop offset="100%" stop-color="#060910"/></linearGradient>
+  </defs>
+  <style>.mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}.sans{font-family:'Inter',-apple-system,'Segoe UI',Arial,sans-serif}.tw{animation:tw 2.8s ease-in-out infinite}@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}</style>
+<rect width="1000" height="309" rx="14" fill="url(#oss-bg)" stroke="#1e3a5f"/>
+<circle cx="26" cy="31" r="3.4" fill="#38bdf8" class="tw"/>
+<text x="38" y="35" class="mono" font-size="11" fill="#7dd3fc" font-weight="700" letter-spacing="2">OPEN SOURCE CONTRIBUTIONS</text>
+<text x="974" y="35" class="mono" font-size="9.5" fill="#64748b" text-anchor="end" letter-spacing="1.4">7 MERGED PRs · TAURUS ♉</text>
+<line x1="20" y1="50" x2="980" y2="50" stroke="#1e3a5f"/>
+<circle cx="30" cy="74" r="3" fill="#22d3ee"/>
+<text x="42" y="78" class="mono" font-size="12" fill="#38bdf8" font-weight="700">FP-PmPL-M-2026/pmpl-final-Kelompok_16</text>
+<text x="972" y="78" class="mono" font-size="10" fill="#7dd3fc" text-anchor="end">6 PRs</text>
+<text x="54" y="100" class="mono" font-size="10.5" fill="#22d3ee">#7</text>
+<text x="104" y="100" class="mono" font-size="10.5" fill="#94a3b8">docs(documentation): add README.md and Logo</text>
+<text x="54" y="119" class="mono" font-size="10.5" fill="#22d3ee">#6</text>
+<text x="104" y="119" class="mono" font-size="10.5" fill="#94a3b8">docs(testing): add project testing documentation</text>
+<text x="54" y="138" class="mono" font-size="10.5" fill="#22d3ee">#5</text>
+<text x="104" y="138" class="mono" font-size="10.5" fill="#94a3b8">feat(code): implement Langit Kita CLI core modules and interactive menu</text>
+<text x="54" y="157" class="mono" font-size="10.5" fill="#22d3ee">#4</text>
+<text x="104" y="157" class="mono" font-size="10.5" fill="#94a3b8">docs(design): add system design documentation</text>
+<text x="54" y="176" class="mono" font-size="10.5" fill="#22d3ee">#3</text>
+<text x="104" y="176" class="mono" font-size="10.5" fill="#94a3b8">docs(use cases): finalize project use cases and add use case diagram</text>
+<text x="54" y="195" class="mono" font-size="10.5" fill="#22d3ee">#1</text>
+<text x="104" y="195" class="mono" font-size="10.5" fill="#94a3b8">docs(plan): finalize project plan and complete SDLC schedule</text>
+<circle cx="30" cy="222" r="3" fill="#22d3ee"/>
+<text x="42" y="226" class="mono" font-size="12" fill="#38bdf8" font-weight="700">HyDE-Project/hyde-gallery</text>
+<text x="972" y="226" class="mono" font-size="10" fill="#7dd3fc" text-anchor="end">1 PR</text>
+<text x="54" y="248" class="mono" font-size="10.5" fill="#22d3ee">#110</text>
+<text x="104" y="248" class="mono" font-size="10.5" fill="#94a3b8">feat(theme): add Chisa theme</text>
+</svg>

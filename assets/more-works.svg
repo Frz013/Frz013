@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64">
+  <defs>
+    <linearGradient id="mw-bg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0c1424"/><stop offset="100%" stop-color="#060910"/></linearGradient>
+    <linearGradient id="mw-line" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.1"/></linearGradient>
+    <style>
+      .mw1 { font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace; font-size:12px; letter-spacing:2.4px; fill:#7dd3fc; font-weight:700; }
+      .mw2 { font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace; font-size:11px; letter-spacing:1.4px; fill:#94a3b8; }
+      .tw { animation: tw 2.8s ease-in-out infinite; }
+      @keyframes tw { 0%,100% { opacity:1; } 50% { opacity:.25; } }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="998.5" height="62.5" rx="13.25" fill="url(#mw-bg)" stroke="#1e3a5f"/>
+  <rect x="0" y="0" width="5" height="64" rx="2.5" fill="url(#mw-line)"/>
+  <circle cx="34" cy="32" r="3.4" fill="#38bdf8" class="tw"/>
+  <text x="50" y="37" class="mw1">MORE ON GITHUB</text>
+  <text x="974" y="37" text-anchor="end" class="mw2">github.com/Frz013?tab=repositories ↗</text>
+  <path d="M 936 26 L 937.2 30.8 L 942 32 L 937.2 33.2 L 936 38 L 934.8 33.2 L 930 32 L 934.8 30.8 Z" fill="#7dd3fc" class="tw"/>
+</svg>

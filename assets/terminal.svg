@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320">
+  <defs>
+
+    <linearGradient id="tw-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0c1424"/><stop offset="100%" stop-color="#060910"/></linearGradient>
+    <linearGradient id="tw-bar" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#101a2e"/><stop offset="100%" stop-color="#0c1424"/></linearGradient>
+  </defs>
+  <style>.mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}.sans{font-family:'Inter',-apple-system,'Segoe UI',Arial,sans-serif}.tw{animation:tw 2.8s ease-in-out infinite}@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}.blink{animation:tb 1s step-end infinite}@keyframes tb{0%,50%{opacity:1}51%,100%{opacity:0}}</style>
+
+  <rect x="0.5" y="0.5" width="999" height="319" rx="14" fill="url(#tw-bg)" stroke="#1e3a5f"/>
+  <path d="M 1 14 Q 1 1 14 1 L 986 1 Q 999 1 999 14 L 999 32 L 1 32 Z" fill="url(#tw-bar)"/>
+  <line x1="1" y1="32" x2="999" y2="32" stroke="#1e3a5f"/>
+  <circle cx="18" cy="16.5" r="4.5" fill="#38bdf8" fill-opacity="0.9"/>
+  <circle cx="33" cy="16.5" r="4.5" fill="#22d3ee" fill-opacity="0.9"/>
+  <circle cx="48" cy="16.5" r="4.5" fill="#7dd3fc" fill-opacity="0.9"/>
+  <text x="500" y="20" text-anchor="middle" class="mono" font-size="10" fill="#64748b">feroz@frz013: ~ — zsh</text>
+  <circle cx="650.9" cy="23.2" r="1.6" fill="#7dd3fc" opacity="0.44"/>
+<circle cx="69.9" cy="29.0" r="1.2" fill="#7dd3fc" opacity="0.74"/>
+<circle cx="627.4" cy="303.3" r="1.6" fill="#e0f2fe" opacity="0.46" class="tw" style="animation-delay:2.93s"/>
+<circle cx="816.1" cy="57.8" r="1.6" fill="#e0f2fe" opacity="0.62"/>
+<circle cx="62.8" cy="19.1" r="0.8" fill="#22d3ee" opacity="0.64" class="tw" style="animation-delay:1.28s"/>
+<circle cx="794.4" cy="223.7" r="0.8" fill="#7dd3fc" opacity="0.57" class="tw" style="animation-delay:1.58s"/>
+<circle cx="875.1" cy="233.4" r="1.0" fill="#e0f2fe" opacity="0.84"/>
+<circle cx="757.1" cy="48.6" r="1.2" fill="#22d3ee" opacity="0.23" class="tw" style="animation-delay:2.00s"/>
+<circle cx="764.6" cy="183.4" r="1.0" fill="#f8fafc" opacity="0.65"/>
+<circle cx="944.7" cy="151.7" r="2.0" fill="#7dd3fc" opacity="0.24"/>
+<circle cx="701.5" cy="207.1" r="2.0" fill="#22d3ee" opacity="0.38"/>
+  <g transform="translate(24, 58)">
+    <text x="0" y="0" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">feroz@frz013</text>
+    <text x="104" y="0" class="mono" font-size="11.5" fill="#94a3b8">:~$</text>
+    <text x="128" y="0" class="mono" font-size="11.5" fill="#e0f2fe">neofetch --minimal</text>
+  </g>
+  <text x="26" y="112" class="mono" font-size="11.5" fill="#7dd3fc">       .--.</text>
+<text x="26" y="128" class="mono" font-size="11.5" fill="#7dd3fc">      |o_o |</text>
+<text x="26" y="144" class="mono" font-size="11.5" fill="#7dd3fc">      |:_/ |</text>
+<text x="26" y="160" class="mono" font-size="11.5" fill="#7dd3fc">     //   \ \ </text>
+<text x="26" y="176" class="mono" font-size="11.5" fill="#7dd3fc">    (|     | )</text>
+<text x="26" y="192" class="mono" font-size="11.5" fill="#7dd3fc">   /&#x27;\_   _/`\ </text>
+<text x="26" y="208" class="mono" font-size="11.5" fill="#7dd3fc">   \___)=(___/</text>
+  <text x="206" y="90" class="mono" font-size="12" fill="#38bdf8" font-weight="600">feroz@github.com</text>
+  <line x1="206" y1="100" x2="980" y2="100" stroke="#1e3a5f"/>
+  <text x="206" y="90" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">feroz@github</text><line x1="206" y1="100" x2="980" y2="100" stroke="#1e3a5f"/><text x="206" y="118" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Name</text><text x="286" y="118" class="mono" font-size="10.5" fill="#e0f2fe">Feroz Prasad Panuluh</text><text x="206" y="135" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Role</text><text x="286" y="135" class="mono" font-size="10.5" fill="#e0f2fe">Software Engineering Student</text><text x="206" y="152" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">School</text><text x="286" y="152" class="mono" font-size="10.5" fill="#e0f2fe">Institut Teknologi Sepuluh Nopember</text><text x="206" y="169" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Location</text><text x="286" y="169" class="mono" font-size="10.5" fill="#e0f2fe">Surabaya, Indonesia</text><text x="206" y="186" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Learning</text><text x="286" y="186" class="mono" font-size="10.5" fill="#e0f2fe">Python · JavaScript · C</text><text x="206" y="203" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Backend</text><text x="286" y="203" class="mono" font-size="10.5" fill="#e0f2fe">Python</text><text x="206" y="220" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Web</text><text x="286" y="220" class="mono" font-size="10.5" fill="#e0f2fe">HTML · CSS</text><text x="206" y="237" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Tools</text><text x="286" y="237" class="mono" font-size="10.5" fill="#e0f2fe">Linux · Git · GitHub · Vim · MySQL</text><text x="206" y="254" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Vibe</text><text x="286" y="254" class="mono" font-size="10.5" fill="#e0f2fe">Coffee ☕ · Lo-fi playlists</text>
+  <text x="206" y="280" class="mono" font-size="10.5" fill="#7dd3fc" font-weight="600">Links</text>
+  <text x="286" y="280" class="mono" font-size="10.5" fill="#22d3ee">instagram.com/ferfero01011010 · github.com/Frz013</text>
+  <g transform="translate(24, 304)">
+    <text x="0" y="0" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">feroz@frz013</text>
+    <text x="104" y="0" class="mono" font-size="11.5" fill="#94a3b8">:~$</text>
+    <rect x="128" y="-10" width="7" height="12" rx="1" fill="#38bdf8" class="blink"/>
+  </g>
+</svg>

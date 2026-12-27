@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280">
+  <defs>
+
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/><stop offset="50%" stop-color="#0c1424"/><stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <radialGradient id="nebula-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2"/><stop offset="45%" stop-color="#0284c7" stop-opacity="0.08"/><stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula-sky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/><stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula-deep" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0369a1" stop-opacity="0.2"/><stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aldebaran" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="30%" stop-color="#7dd3fc" stop-opacity="0.65"/><stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cline" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.85"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="namegrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/><stop offset="45%" stop-color="#7dd3fc"/><stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>.mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}.sans{font-family:'Inter',-apple-system,'Segoe UI',Arial,sans-serif}.tw{animation:tw 2.8s ease-in-out infinite}@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}</style>
+
+  <rect width="1000" height="280" rx="18" fill="url(#bg)"/>
+  <ellipse cx="790" cy="130" rx="250" ry="160" fill="url(#nebula-cyan)"/>
+  <ellipse cx="560" cy="40" rx="230" ry="130" fill="url(#nebula-sky)"/>
+  <ellipse cx="960" cy="250" rx="150" ry="120" fill="url(#nebula-deep)"/>
+  <circle cx="684.1" cy="237.8" r="0.8" fill="#bae6fd" opacity="0.63"/>
+<circle cx="869.2" cy="179.5" r="0.8" fill="#bae6fd" opacity="0.25"/>
+<circle cx="845.8" cy="208.5" r="0.7" fill="#22d3ee" opacity="0.28" class="tw" style="animation-delay:2.05s"/>
+<circle cx="998.0" cy="278.0" r="0.8" fill="#7dd3fc" opacity="0.77"/>
+<circle cx="809.7" cy="225.7" r="1.2" fill="#22d3ee" opacity="0.82"/>
+<circle cx="793.8" cy="71.9" r="0.8" fill="#22d3ee" opacity="0.78" class="tw" style="animation-delay:1.65s"/>
+<circle cx="981.4" cy="187.8" r="1.2" fill="#f8fafc" opacity="0.63"/>
+<circle cx="633.8" cy="73.6" r="1.2" fill="#e0f2fe" opacity="0.60" class="tw" style="animation-delay:2.96s"/>
+<circle cx="577.2" cy="154.0" r="1.6" fill="#bae6fd" opacity="0.78" class="tw" style="animation-delay:2.10s"/>
+<circle cx="629.1" cy="129.8" r="0.7" fill="#22d3ee" opacity="0.81"/>
+<circle cx="43.2" cy="39.7" r="2.0" fill="#22d3ee" opacity="0.62" class="tw" style="animation-delay:0.48s"/>
+<circle cx="886.2" cy="224.9" r="0.8" fill="#f8fafc" opacity="0.54"/>
+<circle cx="656.9" cy="252.4" r="2.0" fill="#e0f2fe" opacity="0.35" class="tw" style="animation-delay:1.49s"/>
+<circle cx="861.6" cy="11.9" r="2.0" fill="#e0f2fe" opacity="0.23"/>
+<circle cx="583.0" cy="159.6" r="0.8" fill="#f8fafc" opacity="0.33"/>
+<circle cx="787.4" cy="155.5" r="0.8" fill="#bae6fd" opacity="0.24" class="tw" style="animation-delay:1.93s"/>
+<circle cx="343.1" cy="25.9" r="0.7" fill="#bae6fd" opacity="0.85" class="tw" style="animation-delay:0.36s"/>
+<circle cx="597.3" cy="21.7" r="1.2" fill="#e0f2fe" opacity="0.44"/>
+<circle cx="834.5" cy="1.6" r="1.0" fill="#bae6fd" opacity="0.52" class="tw" style="animation-delay:2.91s"/>
+<circle cx="669.5" cy="83.0" r="0.7" fill="#22d3ee" opacity="0.53"/>
+<circle cx="910.4" cy="206.7" r="1.0" fill="#22d3ee" opacity="0.64" class="tw" style="animation-delay:2.55s"/>
+<circle cx="350.8" cy="10.7" r="1.2" fill="#22d3ee" opacity="0.26"/>
+<circle cx="758.1" cy="167.9" r="0.7" fill="#f8fafc" opacity="0.32"/>
+<circle cx="435.0" cy="38.4" r="0.7" fill="#7dd3fc" opacity="0.44"/>
+<circle cx="603.2" cy="81.5" r="1.0" fill="#bae6fd" opacity="0.26"/>
+<circle cx="583.3" cy="121.6" r="1.0" fill="#e0f2fe" opacity="0.39" class="tw" style="animation-delay:2.90s"/>
+<circle cx="887.2" cy="207.1" r="0.7" fill="#bae6fd" opacity="0.79"/>
+<circle cx="681.6" cy="25.1" r="1.0" fill="#7dd3fc" opacity="0.42" class="tw" style="animation-delay:2.41s"/>
+<circle cx="666.6" cy="261.9" r="1.6" fill="#22d3ee" opacity="0.33"/>
+<circle cx="393.1" cy="15.2" r="1.6" fill="#7dd3fc" opacity="0.27" class="tw" style="animation-delay:0.41s"/>
+<circle cx="961.9" cy="83.4" r="0.7" fill="#f8fafc" opacity="0.23" class="tw" style="animation-delay:0.09s"/>
+<circle cx="726.9" cy="30.0" r="2.0" fill="#f8fafc" opacity="0.76"/>
+<circle cx="999.6" cy="226.5" r="1.2" fill="#bae6fd" opacity="0.60"/>
+<circle cx="833.2" cy="200.5" r="1.0" fill="#7dd3fc" opacity="0.27" class="tw" style="animation-delay:0.93s"/>
+<circle cx="996.1" cy="131.9" r="1.0" fill="#bae6fd" opacity="0.71"/>
+<circle cx="450.2" cy="1.0" r="0.7" fill="#e0f2fe" opacity="0.37"/>
+<circle cx="332.0" cy="262.4" r="0.8" fill="#f8fafc" opacity="0.47" class="tw" style="animation-delay:2.98s"/>
+<circle cx="761.8" cy="135.5" r="1.0" fill="#bae6fd" opacity="0.50"/>
+<circle cx="902.0" cy="150.3" r="0.8" fill="#22d3ee" opacity="0.66"/>
+<circle cx="831.4" cy="8.1" r="0.7" fill="#22d3ee" opacity="0.73" class="tw" style="animation-delay:0.54s"/>
+<circle cx="834.5" cy="60.0" r="2.0" fill="#22d3ee" opacity="0.22"/>
+<circle cx="681.2" cy="83.5" r="1.6" fill="#bae6fd" opacity="0.62" class="tw" style="animation-delay:2.20s"/>
+<circle cx="225.7" cy="6.0" r="0.7" fill="#bae6fd" opacity="0.41"/>
+<circle cx="892.0" cy="254.0" r="2.0" fill="#bae6fd" opacity="0.60"/>
+<circle cx="524.6" cy="277.9" r="0.8" fill="#e0f2fe" opacity="0.68"/>
+<circle cx="931.9" cy="228.8" r="0.8" fill="#f8fafc" opacity="0.67"/>
+<circle cx="667.2" cy="165.4" r="1.0" fill="#bae6fd" opacity="0.28"/>
+<circle cx="178.4" cy="29.3" r="1.6" fill="#bae6fd" opacity="0.60" class="tw" style="animation-delay:1.53s"/>
+<circle cx="775.0" cy="245.4" r="1.2" fill="#e0f2fe" opacity="0.73"/>
+<circle cx="413.9" cy="261.2" r="1.2" fill="#e0f2fe" opacity="0.82" class="tw" style="animation-delay:1.01s"/>
+<circle cx="672.3" cy="255.5" r="2.0" fill="#f8fafc" opacity="0.44"/>
+<circle cx="784.4" cy="276.1" r="1.2" fill="#22d3ee" opacity="0.47"/>
+<circle cx="564.2" cy="209.9" r="0.7" fill="#f8fafc" opacity="0.34"/>
+<circle cx="299.9" cy="271.1" r="0.8" fill="#22d3ee" opacity="0.81"/>
+<circle cx="974.3" cy="25.0" r="0.7" fill="#bae6fd" opacity="0.82" class="tw" style="animation-delay:1.66s"/>
+<circle cx="627.9" cy="87.7" r="0.7" fill="#bae6fd" opacity="0.65"/>
+<circle cx="565.4" cy="247.4" r="2.0" fill="#22d3ee" opacity="0.66" class="tw" style="animation-delay:2.39s"/>
+<circle cx="853.0" cy="43.4" r="0.7" fill="#f8fafc" opacity="0.60"/>
+  <g opacity="0.85"><line x1="640" y1="96" x2="688" y2="128" stroke="url(#cline)" stroke-width="1.2" stroke-opacity="0.7"/><line x1="688" y1="128" x2="735" y2="112" stroke="url(#cline)" stroke-width="1.2" stroke-opacity="0.7"/><line x1="735" y1="112" x2="782" y2="142" stroke="url(#cline)" stroke-width="1.2" stroke-opacity="0.7"/><line x1="782" y1="142" x2="832" y2="118" stroke="url(#cline)" stroke-width="1.2" stroke-opacity="0.7"/><line x1="832" y1="118" x2="888" y2="84" stroke="url(#cline)" stroke-width="1.2" stroke-opacity="0.7"/><line x1="735" y1="112" x2="760" y2="88" stroke="url(#cline)" stroke-width="1.2" stroke-opacity="0.7"/><line x1="688" y1="128" x2="712" y2="164" stroke="url(#cline)" stroke-width="1.2" stroke-opacity="0.7"/><circle cx="640" cy="96" r="6" fill="#7dd3fc" opacity="0.18"/><circle cx="640" cy="96" r="3" fill="#7dd3fc" class="tw" style="animation-delay:0.00s"/><circle cx="688" cy="128" r="7" fill="#f8fafc" opacity="0.18"/><circle cx="688" cy="128" r="4" fill="#f8fafc" class="tw" style="animation-delay:0.35s"/><circle cx="735" cy="112" r="6" fill="#22d3ee" opacity="0.18"/><circle cx="735" cy="112" r="3" fill="#22d3ee" class="tw" style="animation-delay:0.70s"/><circle cx="782" cy="142" r="7" fill="#38bdf8" opacity="0.18"/><circle cx="782" cy="142" r="4" fill="#38bdf8" class="tw" style="animation-delay:1.05s"/><circle cx="832" cy="118" r="8" fill="#38bdf8" opacity="0.18"/><circle cx="832" cy="118" r="5" fill="#38bdf8" class="tw" style="animation-delay:1.40s"/><circle cx="888" cy="84" r="7" fill="#38bdf8" opacity="0.18"/><circle cx="888" cy="84" r="4" fill="#38bdf8" class="tw" style="animation-delay:1.75s"/><circle cx="712" cy="164" r="6" fill="#7dd3fc" opacity="0.18"/><circle cx="712" cy="164" r="3" fill="#7dd3fc" class="tw" style="animation-delay:2.10s"/><circle cx="760" cy="88" r="5.5" fill="#bae6fd" opacity="0.18"/><circle cx="760" cy="88" r="2.5" fill="#bae6fd" class="tw" style="animation-delay:2.45s"/><circle cx="832" cy="118" r="26" fill="url(#aldebaran)"/><circle cx="832" cy="118" r="4.5" fill="#ffffff"/><text x="848" y="112" class="mono" font-size="9" fill="#7dd3fc" letter-spacing="1.2">α TAU</text><text x="848" y="126" class="mono" font-size="8" fill="#64748b" letter-spacing="1">ALDEBARAN</text><text x="600" y="212" class="mono" font-size="10" fill="#7dd3fc" letter-spacing="3">TAURUS ♉</text></g>
+  <rect x="0.75" y="0.75" width="998.5" height="278.5" rx="17.25" fill="none" stroke="#1e3a5f" stroke-opacity="0.8"/>
+  <g transform="translate(56, 76)">
+    <circle cx="4" cy="-4" r="3.2" fill="#38bdf8" class="tw"/>
+    <text x="16" y="0" class="mono" font-size="11" letter-spacing="3" fill="#7dd3fc" font-weight="700">TAURUS ♉ · SOFTWARE ENGINEERING STUDENT</text>
+  </g>
+  <text x="54" y="156" class="sans" font-size="70" font-weight="800" fill="url(#namegrad)" letter-spacing="-1.5">Feroz</text>
+  <text x="58" y="190" class="mono" font-size="15" letter-spacing="2.2" fill="#e0f2fe">FEROZ PRASAD PANULUH</text>
+  <line x1="58" y1="204" x2="470" y2="204" stroke="url(#rule)" stroke-width="1"/>
+  <text x="58" y="228" class="mono" font-size="11.5" letter-spacing="1.2" fill="#94a3b8">Python · JavaScript · C · Linux · Vim</text>
+  <text x="58" y="252" class="mono" font-size="10" letter-spacing="1.6" fill="#64748b">SURABAYA, INDONESIA · INSTITUT TEKNOLOGI SEPULUH NOPEMBER</text>
+</svg>
