@@ -17,7 +17,7 @@
 <text x="240" y="146" class="mono" font-size="9" fill="#94a3b8" letter-spacing="1.4">MERGED PRs</text>
 <text x="34" y="172" class="sans" font-size="28" font-weight="800" fill="#38bdf8">3</text>
 <text x="36" y="188" class="mono" font-size="9" fill="#94a3b8" letter-spacing="1.4">TOTAL STARS</text>
-<text x="238" y="172" class="sans" font-size="28" font-weight="800" fill="#38bdf8">111</text>
+<text x="238" y="172" class="sans" font-size="28" font-weight="800" fill="#38bdf8">112</text>
 <text x="240" y="188" class="mono" font-size="9" fill="#94a3b8" letter-spacing="1.4">CONTRIBUTIONS · 12M</text>
 <rect x="472" y="0" width="520" height="192" rx="14" fill="url(#tl-bg)" stroke="#1e3a5f"/>
 <circle cx="490" cy="30" r="3.2" fill="#38bdf8" class="tw" style="animation-delay:.6s"/>
