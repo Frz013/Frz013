@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Frz013">
-  <img src="./assets/banner.svg" alt="Feroz — Software Engineering Student (Taurus)" width="100%" />
+  <img src="./assets/banner.svg" alt="Feroz — Software Engineering Student" width="100%" />
 </a>
 
 <br/>
@@ -46,7 +46,7 @@
 ### 02 · Terminal & Now
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="Feroz Terminal — neofetch --taurus" width="100%" />
+  <img src="./assets/terminal.svg" alt="Feroz Terminal — neofetch --minimal" width="100%" />
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%" />

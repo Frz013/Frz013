@@ -79,7 +79,7 @@ def banner():
                  f'<circle cx="832" cy="118" r="4.5" fill="#ffffff"/>'
                  + T(848, 112, "α TAU", size=9, fill=C["sky3"], ls="1.2")
                  + T(848, 126, "ALDEBARAN", size=8, fill=C["dim"], ls="1")
-                 + T(600, 212, "TAURUS ♉", size=10, fill=C["sky3"], ls="3"))
+                 + T(600, 212, "CONSTELLATION · ALDEBARAN", size=10, fill=C["sky3"], ls="2.2"))
     body = f"""
   <rect width="1000" height="280" rx="18" fill="url(#bg)"/>
   <ellipse cx="790" cy="130" rx="250" ry="160" fill="url(#nebula-cyan)"/>
@@ -90,7 +90,7 @@ def banner():
   <rect x="0.75" y="0.75" width="998.5" height="278.5" rx="17.25" fill="none" stroke="#1e3a5f" stroke-opacity="0.8"/>
   <g transform="translate(56, 76)">
     <circle cx="4" cy="-4" r="3.2" fill="#38bdf8" class="tw"/>
-    <text x="16" y="0" class="mono" font-size="11" letter-spacing="3" fill="#7dd3fc" font-weight="700">TAURUS ♉ · SOFTWARE ENGINEERING STUDENT</text>
+    <text x="16" y="0" class="mono" font-size="11" letter-spacing="3" fill="#7dd3fc" font-weight="700">FRZ013 OBSERVATORY · SOFTWARE ENGINEERING STUDENT</text>
   </g>
   <text x="54" y="156" class="sans" font-size="70" font-weight="800" fill="url(#namegrad)" letter-spacing="-1.5">Feroz</text>
   <text x="58" y="190" class="mono" font-size="15" letter-spacing="2.2" fill="#e0f2fe">FEROZ PRASAD PANULUH</text>
@@ -187,32 +187,32 @@ def trophy(data):
     items = [
         (data["joined"], "FIRST REPOSITORY", "GitHub journey begins"),
         (f"{data['merged_prs']} MERGED PRs", "OPEN SOURCE", f"across {len(pr_repos)} repositories"),
-        ("CHISA THEME" if has_hyde else "CHISA THEME", "HYDE GALLERY" if has_hyde else "HYDE THEME",
+        ("CHISA THEME", "HYDE GALLERY" if has_hyde else "HYDE THEME",
          "merged into hyde-gallery" if has_hyde else "★ theme for HyDE"),
-        (f"{data['followers']} FOLLOWERS", "TAURUS OBSERVATORY", f"{data['public_repos']} public repos · {data['total_stars']} stars"),
+        (f"{data['followers']} FOLLOWERS", "OBSERVATORY", f"{data['public_repos']} public repos · {data['total_stars']} stars"),
     ]
     xs = [130, 380, 630, 880]
     cols = [C["sky4"], C["cyan"], C["sky3"], C["sky5"]]
-    line = f'<line x1="90" y1="68" x2="910" y2="68" stroke="url(#tline)" stroke-width="1.4" stroke-dasharray="4 6" opacity="0.8"/>'
+    line = f'<line x1="90" y1="80" x2="910" y2="80" stroke="url(#tline)" stroke-width="1.4" stroke-dasharray="4 6" opacity="0.8"/>'
     nodes = "".join(
-        f'<circle cx="{x}" cy="68" r="14" fill="{col}" opacity="0.12" class="tw" style="animation-delay:{i * 0.4:.1f}s"/>'
-        f'<circle cx="{x}" cy="68" r="6" fill="{col}" class="tw" style="animation-delay:{i * 0.4:.1f}s"/>'
-        f'<circle cx="{x}" cy="68" r="2.4" fill="#ffffff"/>'
+        f'<circle cx="{x}" cy="80" r="14" fill="{col}" opacity="0.12" class="tw" style="animation-delay:{i * 0.4:.1f}s"/>'
+        f'<circle cx="{x}" cy="80" r="6" fill="{col}" class="tw" style="animation-delay:{i * 0.4:.1f}s"/>'
+        f'<circle cx="{x}" cy="80" r="2.4" fill="#ffffff"/>'
         for i, (x, col) in enumerate(zip(xs, cols)))
     texts = "".join(
-        T(x, 104, title, anchor="middle", size=12, fill=col, weight=700, ls="1.4")
-        + T(x, 122, sub, anchor="middle", size=9.5, fill=C["dim"], ls="0.8")
+        T(x, 116, title, anchor="middle", size=12, fill=col, weight=700, ls="1.4")
+        + T(x, 134, sub, anchor="middle", size=9.5, fill=C["dim"], ls="0.8")
         for x, (title, _lbl, sub), col in zip(xs, items, cols))
-    labels = "".join(T(x, 40, lbl, anchor="middle", size=9, fill=C["muted"], ls="2.2") for x, (_t, lbl, _s) in zip(xs, items))
+    labels = "".join(T(x, 58, lbl, anchor="middle", size=9, fill=C["muted"], ls="2.2") for x, (_t, lbl, _s) in zip(xs, items))
     body = f"""
-  <rect width="1000" height="140" rx="14" fill="url(#tbg)" stroke="#1e3a5f" stroke-opacity="0.7"/>
-  <text x="26" y="34" class="mono" font-size="11" letter-spacing="2.4" fill="#7dd3fc" font-weight="700">✦ CONSTELLATION ACHIEVEMENTS</text>
-  <text x="974" y="34" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.4" fill="#64748b">TAURUS ♉ · AUTO-SYNCED</text>
+  <rect width="1000" height="152" rx="14" fill="url(#tbg)" stroke="#1e3a5f" stroke-opacity="0.7"/>
+  <text x="26" y="28" class="mono" font-size="11" letter-spacing="2.4" fill="#7dd3fc" font-weight="700">✦ CONSTELLATION ACHIEVEMENTS</text>
+  <text x="974" y="28" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.4" fill="#64748b">FRZ013 OBSERVATORY · AUTO-SYNCED</text>
   {line}{nodes}{labels}{texts}"""
     defs = """
     <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0c1424"/><stop offset="100%" stop-color="#060910"/></linearGradient>
     <linearGradient id="tline" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2"/><stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.9"/><stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.2"/></linearGradient>"""
-    return svg(1000, 140, body, defs)
+    return svg(1000, 152, body, defs)
 
 
 MORE_WORKS = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64">
