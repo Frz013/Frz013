@@ -372,6 +372,7 @@
 <rect x="844" y="138" width="13" height="13" rx="3" fill="#0e1a2e"/>
 <rect x="844" y="154" width="13" height="13" rx="3" fill="#0e1a2e"/>
 <rect x="860" y="58" width="13" height="13" rx="3" fill="#075985"/>
+<rect x="860" y="74" width="13" height="13" rx="3" fill="#0e1a2e"/>
 <text x="30" y="182" class="mono" font-size="9" fill="#64748b">less</text>
 <rect x="58" y="172" width="12" height="12" rx="3" fill="#0e1a2e"/>
 <rect x="75" y="172" width="12" height="12" rx="3" fill="#075985"/>
