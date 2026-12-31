@@ -8,17 +8,17 @@
 <text x="38" y="34" class="mono" font-size="11" fill="#7dd3fc" font-weight="700" letter-spacing="2">RECENT PUSHES</text>
 <line x1="24" y1="46" x2="588" y2="46" stroke="#1e3a5f"/>
 <circle cx="32" cy="68" r="2.6" fill="#22d3ee"/>
-<text x="44" y="72" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">Karasu</text>
-<text x="190" y="72" class="mono" font-size="10" fill="#94a3b8">Media downloader with a terminal UI and CLI…</text>
-<text x="588" y="72" class="mono" font-size="9.5" fill="#64748b" text-anchor="end">29 Dec 2026</text>
+<text x="44" y="72" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">Library</text>
+<text x="190" y="72" class="mono" font-size="10" fill="#94a3b8">Reading list and watch list</text>
+<text x="588" y="72" class="mono" font-size="9.5" fill="#64748b" text-anchor="end">20 Nov 2026</text>
 <circle cx="32" cy="92" r="2.6" fill="#22d3ee"/>
-<text x="44" y="96" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">Library</text>
-<text x="190" y="96" class="mono" font-size="10" fill="#94a3b8">Reading list and watch list</text>
+<text x="44" y="96" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">ChatBotPy</text>
+<text x="190" y="96" class="mono" font-size="10" fill="#94a3b8">No description</text>
 <text x="588" y="96" class="mono" font-size="9.5" fill="#64748b" text-anchor="end">20 Nov 2026</text>
 <circle cx="32" cy="116" r="2.6" fill="#22d3ee"/>
-<text x="44" y="120" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">ChatBotPy</text>
+<text x="44" y="120" class="mono" font-size="11.5" fill="#38bdf8" font-weight="600">C-basic-ITS</text>
 <text x="190" y="120" class="mono" font-size="10" fill="#94a3b8">No description</text>
-<text x="588" y="120" class="mono" font-size="9.5" fill="#64748b" text-anchor="end">20 Nov 2026</text>
+<text x="588" y="120" class="mono" font-size="9.5" fill="#64748b" text-anchor="end">02 Nov 2026</text>
 <rect x="616" y="0" width="376" height="150" rx="14" fill="url(#an-bg)" stroke="#1e3a5f"/>
 <circle cx="634" cy="30" r="3.2" fill="#22d3ee" class="tw" style="animation-delay:.7s"/>
 <text x="646" y="34" class="mono" font-size="11" fill="#7dd3fc" font-weight="700" letter-spacing="2">NOW</text>

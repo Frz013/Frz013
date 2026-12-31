@@ -26,7 +26,7 @@
 <text x="572" y="76" class="sans" font-size="12.5" fill="#e0f2fe" font-weight="600">First GitHub repository · Feb 2024</text>
 <text x="572" y="91" class="mono" font-size="10" fill="#94a3b8">The Taurus observatory opens</text>
 <circle cx="552" cy="122" r="5" fill="#22d3ee" class="tw" style="animation-delay:0.4s"/><circle cx="552" cy="122" r="2.2" fill="#ffffff"/>
-<text x="572" y="120" class="sans" font-size="12.5" fill="#e0f2fe" font-weight="600">9 public repositories · 3 stars</text>
+<text x="572" y="120" class="sans" font-size="12.5" fill="#e0f2fe" font-weight="600">8 public repositories · 3 stars</text>
 <text x="572" y="135" class="mono" font-size="10" fill="#94a3b8">Chisa theme leads the constellation</text>
 <circle cx="552" cy="166" r="5" fill="#0ea5e9" class="tw" style="animation-delay:0.8s"/><circle cx="552" cy="166" r="2.2" fill="#ffffff"/>
 <text x="572" y="164" class="sans" font-size="12.5" fill="#e0f2fe" font-weight="600">7 merged pull requests · 2 repositories</text>
@@ -35,6 +35,6 @@
 <text x="572" y="208" class="sans" font-size="12.5" fill="#e0f2fe" font-weight="600">Chisa theme merged into HyDE gallery</text>
 <text x="572" y="223" class="mono" font-size="10" fill="#94a3b8">pull request #110 · HyDE-Project/hyde-gallery</text>
 <circle cx="552" cy="254" r="5" fill="#0284c7" class="tw" style="animation-delay:1.6s"/><circle cx="552" cy="254" r="2.2" fill="#ffffff"/>
-<text x="572" y="252" class="sans" font-size="12.5" fill="#e0f2fe" font-weight="600">18 followers · 118 contributions this year</text>
+<text x="572" y="252" class="sans" font-size="12.5" fill="#e0f2fe" font-weight="600">18 followers · 120 contributions this year</text>
 <text x="572" y="267" class="mono" font-size="10" fill="#94a3b8">Taurus ♉ · Surabaya, Indonesia</text>
 </svg>
